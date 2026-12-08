@@ -1,5 +1,5 @@
 <div class="front-panel container">
-  <div class="front-image" style="background-image: url('img/banners/1.jpg');"></div>
+  <div class="front-image" style="background-image: url('img/banners/3.jpg');"></div>
   <div class="front-title container">
     <div class="home-header">Machine Learning Lab.</div>
     <div class="home-sub">"We strive to understand human intelligence through the computational lens."</div>
@@ -749,14 +749,14 @@
 </div>
 
 <script>
-  var currentBackground = 1;
+  var currentBackground = 3;
   // preload images
-  for (let i = 1; i <= 10; i++) {
+  for (let i = 3; i <= 8; i++) {
     var pic = new Image();
     pic.src = "img/banners/" + i + ".jpg";
   }
   setInterval(function () {
     $(".front-image").css({ "background-image": "url(img/banners/" + currentBackground + ".jpg)" });
-    currentBackground = (currentBackground % 10) + 1
+    currentBackground = ((currentBackground - 2) % 6) + 3
   }, 3000);
 </script>
